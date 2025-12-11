@@ -1,0 +1,26 @@
+{
+  "name": "Jass Technologies - IT Agency & Digital Solutions",
+  "short_name": "Jass Technologies",
+  "description": "Leading IT agency providing professional web development, SEO, application development, and digital transformation services for businesses worldwide.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#00BFA5",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "portrait-primary",
+  "categories": ["business", "technology", "productivity"],
+  "lang": "en",
+  "dir": "ltr"
+}

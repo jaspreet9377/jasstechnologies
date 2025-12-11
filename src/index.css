@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 168 100% 37%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 14 100% 57%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 0 0% 88%;
+    --muted-foreground: 0 0% 62%;
+    --accent: 45 100% 51%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 168 100% 37%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 168 100% 37%;
+    --primary-foreground: 0 0% 7%;
+    --secondary: 14 100% 57%;
+    --secondary-foreground: 0 0% 7%;
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 45 100% 51%;
+    --accent-foreground: 0 0% 7%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 95%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 168 100% 37%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.hero-gradient {
+  @apply bg-gradient-to-r from-primary via-secondary to-accent;
+}
+
+.service-card:hover {
+  @apply transform -translate-y-1 transition-all duration-300;
+}
+
+.service-icon {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+}
+
+.primary-gradient-bg {
+  @apply bg-gradient-to-r from-primary via-secondary to-accent text-white;
+}
+
+.primary-gradient-button {
+  @apply bg-gradient-to-r from-primary via-secondary to-accent hover:opacity-90 text-white transition-opacity;
+}
+
+.section-heading {
+  @apply text-3xl md:text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+}
+
+.gradient-border {
+  @apply border-2 border-transparent bg-origin-border;
+  background-image: linear-gradient(white, white), linear-gradient(90deg, #00BFA5 0%, #FF5722 50%, #FFC107 100%);
+  background-clip: padding-box, border-box;
+}
+
+.image-with-gradient {
+  @apply relative overflow-hidden;
+}
+
+.image-with-gradient img {
+  @apply w-full h-full object-cover;
+}
+
+.image-with-gradient::after {
+  content: '';
+  @apply absolute inset-0 bg-rainbow-gradient opacity-30 pointer-events-none;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes slide-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.3s forwards;
+}
+
+.animate-slide-left {
+  animation: slide-left 30s linear infinite;
+}
+
+.animate-slide-right {
+  animation: slide-right 30s linear infinite;
+}
